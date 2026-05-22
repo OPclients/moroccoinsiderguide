@@ -8,31 +8,19 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;600;700;800&family=Material+Symbols+Outlined:wght@300;400&family=Noto+Serif:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="icon" href="assets/images/favicon.png">
-    <link rel="stylesheet" href="assets/styles.css">
+    <link rel="icon" href="assets/img/favicon.png">
+    <link rel="stylesheet" href="assets/css/style.css">
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
-    <header class="site-header">
-      <div class="nav-shell">
-        <a class="brand" href="index.html" aria-label="Morocco Insider Guide home"><img src="assets/images/logo.png" alt="Morocco Insider Guide" width="1214" height="270"></a>
-        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
-        <nav class="primary-nav" aria-label="Primary navigation">
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="tours/tours.html">Tours</a>
-          <a href="about/about.html">About</a>
-          <a href="contact/contact.html">Contact</a>
-        </nav>
-        <a class="btn btn-primary" href="contact/contact.html">Book Now</a>
-      </div>
-    </header>
+    <div data-site-nav></div>
     <main id="main" class="page-main">
-      <section class="hero" style="--hero-image: url('assets/images/hero-architecture.jpg')">
+      <section class="hero" id="hero" style="--hero-image: url('assets/img/hero-architecture.jpg')">
         <div class="hero-inner reveal">
           <h1>Unveil the<br>Hidden Soul<br>of Marrakech</h1>
           <p class="lead">Experience the Red City through the eyes of a local expert. Bespoke journeys into the heart of the Medina and beyond.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="contact/contact.html">Book Your Tour</a>
+            <a class="btn btn-primary" href="contact.html">Book Your Tour</a>
             <a class="btn btn-secondary" href="https://wa.me/212689216528">Contact Me</a>
           </div>
         </div>
@@ -47,39 +35,39 @@
             <p class="lead" style="margin-top: 24px;">I am Said, your gateway to the authentic Morocco. Beyond the tourist trails, I offer personal insights into centuries-old</p>
           </div>
           <div class="image-stack reveal">
-            <img src="assets/images/miltiadis-fragkidis-ILxHs003uMc-unsplash.jpg" alt="Marrakech Marketplace" loading="lazy">
-            <img src="assets/images/zakariae-daoui-Dql2_LN5sRg-unsplash.jpg" alt="Marrakech Alleyway" loading="lazy">
+            <img src="assets/img/miltiadis-fragkidis-ILxHs003uMc-unsplash.jpg" alt="Marrakech Marketplace" loading="lazy">
+            <img src="assets/img/zakariae-daoui-Dql2_LN5sRg-unsplash.jpg" alt="Marrakech Alleyway" loading="lazy">
           </div>
         </div>
       </section>
 
-      <section class="section section-muted">
+      <section class="section section-muted featured-services" id="featured-services">
         <div class="container">
           <div class="section-heading reveal">
             <div>
               <p class="eyebrow">Curated Journeys</p>
               <h2>Featured Tours</h2>
             </div>
-            <a class="btn btn-ghost" href="tours/tours.html">View all tours</a>
+            <a class="btn btn-ghost" href="services.html">View all tours</a>
           </div>
           <div class="cards-grid">
             <article class="feature-card reveal">
               <span class="tag">Half Day Tours</span>
               <h3>The Imperial Heritage</h3>
               <p>A focused 4-hour exploration diving deep into the architectural marvels and historical secrets of the Medina. We uncover the hidden gardens, ancient madrasas, and majestic palaces that define the city's unique identity.</p>
-              <a class="card-link" href="tours/tours.html" aria-label="View The Imperial Heritage tour">arrow_right_alt</a>
+              <a class="card-link" href="services.html" aria-label="View The Imperial Heritage tour">arrow_right_alt</a>
             </article>
             <article class="feature-card reveal">
               <span class="tag">Full Day Tours</span>
               <h3>The Complete Marrakech Immersion</h3>
               <p>A comprehensive 8-hour journey through the city's greatest highlights. We combine the grand palaces, lush historical gardens, and vibrant local neighborhoods into one seamless day, giving you the ultimate experience.</p>
-              <a class="card-link" href="tours/tours.html" aria-label="View The Complete Marrakech Immersion tour">arrow_right_alt</a>
+              <a class="card-link" href="services.html" aria-label="View The Complete Marrakech Immersion tour">arrow_right_alt</a>
             </article>
             <article class="feature-card reveal">
               <span class="tag">Food &amp; Shopping Tours</span>
               <h3>Food &amp; Shopping Tour</h3>
               <p>Immerse your senses in the labyrinthine medina. Taste the true soul of Moroccan street food, from slow-cooked Tanjia to fresh Msemen, before meeting master craftsmen in their hidden workshops.</p>
-              <a class="card-link" href="tours/tours.html" aria-label="View Food & Shopping Tour">arrow_right_alt</a>
+              <a class="card-link" href="services.html" aria-label="View Food & Shopping Tour">arrow_right_alt</a>
             </article>
           </div>
           <div class="benefits-grid">
@@ -91,9 +79,9 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section benefits" id="benefits">
         <div class="container split-grid">
-          <div class="media-frame reveal"><img src="assets/images/medina-tour.jpeg" alt="Medina Tour" loading="lazy"></div>
+          <div class="media-frame reveal"><img src="assets/img/medina-tour.jpeg" alt="Medina Tour" loading="lazy"></div>
           <div class="reveal">
             <h2>Discover Marrakech<br>Like a Local</h2>
             <div class="local-list">
@@ -108,13 +96,13 @@
       <section class="section section-dark">
         <div class="container review-panel reveal">
           <div>
-            <img class="review-logo" src="assets/images/tripadvisor.png" alt="TripAdvisor Logo" loading="lazy">
+            <img class="review-logo" src="assets/img/tripadvisor.png" alt="TripAdvisor Logo" loading="lazy">
             <p class="eyebrow">Featured on TripAdvisor</p>
             <h2>"The absolute best way to discover the true heart and hidden gems of Marrakech."</h2>
           </div>
           <div>
             <div class="traveler">
-              <img src="assets/images/recent-traveler.jpg" alt="Recent Traveler" loading="lazy">
+              <img src="assets/img/recent-traveler.jpg" alt="Recent Traveler" loading="lazy">
               <div><strong>Emily R.</strong><p>Verified Review</p></div>
             </div>
             <p class="stars" style="margin-top: 22px;">star star star star star</p>
@@ -125,7 +113,7 @@
         </div>
       </section>
 
-      <section class="section">
+      <section class="section cta" id="cta">
         <div class="container cta-band reveal">
           <div>
             <h2>Plan Your Marrakech Experience</h2>
@@ -133,21 +121,12 @@
           </div>
           <div class="hero-actions" style="margin-top: 0;">
             <a class="btn btn-primary" href="https://wa.me/212689216528">WhatsApp Me Now</a>
-            <a class="btn btn-secondary" href="contact/contact.html">Send an Email</a>
+            <a class="btn btn-secondary" href="contact.html">Send an Email</a>
           </div>
         </div>
       </section>
     </main>
-    <footer class="site-footer">
-      <div class="container footer-grid">
-        <div class="footer-brand"><img src="assets/images/logo.png" alt="Morocco Insider Guide" width="1214" height="270"><p>"Your bridge to the authentic soul of Morocco. We curate private, licensed journeys through the Médina, the High Atlas, and beyond."</p></div>
-        <div><h4>Discovery</h4><ul class="footer-list"><li><a href="tours/tours.html">Our Tours</a></li><li><a href="tours/tours.html#full">Full Day Tours</a></li><li><a href="tours/tours.html#half">Half Day Toursg</a></li><li><a href="tours/tours.html#Sensory">Sensory Experiences</a></li></ul></div>
-        <div><h4>Company</h4><ul class="footer-list"><li><a href="index.html">Home</a></li><li><a href="contact/contact.html">Contact</a></li><li><a href="about/about.html">About</a></li></ul></div>
-        <nav class="footer-info" aria-label="Information"><h3>Information</h3><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms &amp; Conditions</a><a href="cancellation-policy.html">Cancellation Policy</a><a href="contact/contact.html">Contact</a></nav>
-        <div><h4>Direct Inquiry</h4><a class="contact-channel" href="https://wa.me/212689216528"><span class="icon">chat</span><span><strong>WhatsApp</strong><br>+212 689 216 528</span></a><a class="contact-channel" style="margin-top: 12px;" href="mailto:Ounassersaid.so@gmail.com"><span class="icon">alternate_email</span><span><strong>Email</strong><br>Ounassersaid.so@gmail.com</span></a></div>
-      </div>
-      <div class="container footer-bottom">Morocco Insider Guide</div>
-    </footer>
-    <script src="assets/script.js"></script>
+    <div data-site-footer></div>
+    <script src="assets/js/script.js"></script>
   </body>
 </html>

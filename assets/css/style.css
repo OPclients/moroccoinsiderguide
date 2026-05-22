@@ -176,6 +176,7 @@ select {
 }
 
 .primary-nav a[aria-current="page"],
+.primary-nav a.active,
 .primary-nav a:hover {
   color: var(--deep-brown);
   background: rgba(212, 154, 57, 0.24);
@@ -1091,6 +1092,11 @@ select:focus {
 .site-footer .icon {
   background: rgba(212, 154, 57, 0.18);
   color: #f0bd5d;
+}
+
+.footer-address {
+  margin-top: 14px;
+  color: rgba(255, 247, 234, 0.72);
 }
 
 .footer-bottom {
